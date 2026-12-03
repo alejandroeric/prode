@@ -1,16 +1,13 @@
-// app.js — Logica del frontend.
-// Por ahora solo confirma que el frontend puede hablar con el backend
-// llamando a la ruta de prueba /api/ping.
+// app.js — Splash screen: verifica el servidor y redirige al destino correcto.
 
 async function verificarServidor() {
   const estado = document.getElementById('estado');
   try {
-    const respuesta = await fetch('/api/ping');
-    const datos = await respuesta.json();
-    estado.textContent = datos.mensaje;
-    estado.style.color = '#00e676';
+    await fetch('/api/ping');
+    const sesion = localStorage.getItem('jugador_sesion');
+    window.location.replace(sesion ? '/fixture.html' : '/entrar.html');
   } catch (error) {
-    estado.textContent = 'No se pudo conectar con el servidor';
+    estado.textContent = 'Error al conectar con el servidor';
     estado.style.color = '#ff1744';
   }
 }
