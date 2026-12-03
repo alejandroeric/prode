@@ -1,18 +1,24 @@
 {
-  "name": "Prode Fútbol Argentino",
-  "short_name": "Prode",
+  "name": "De Rabona FC",
+  "short_name": "De Rabona",
   "description": "Juego de pronósticos de la Liga Profesional Argentina",
   "start_url": "/fixture.html",
   "display": "standalone",
-  "background_color": "#050a06",
+  "background_color": "#ffffff",
   "theme_color": "#050a06",
   "orientation": "portrait",
   "icons": [
     {
+      "src": "/images/logosinfondo.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
       "src": "/icono.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }

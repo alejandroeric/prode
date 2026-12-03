@@ -1,18 +1,24 @@
 {
-  "name": "Prode — Administrador",
-  "short_name": "Prode Admin",
-  "description": "Panel de administración del Prode Fútbol Argentino",
+  "name": "De Rabona FC — Admin",
+  "short_name": "DR Admin",
+  "description": "Panel de administración de De Rabona FC",
   "start_url": "/admin.html",
   "display": "standalone",
-  "background_color": "#050a06",
+  "background_color": "#ffffff",
   "theme_color": "#050a06",
   "orientation": "portrait",
   "icons": [
     {
+      "src": "/images/logosinfondo.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
       "src": "/icono.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
