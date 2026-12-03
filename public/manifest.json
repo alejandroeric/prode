@@ -4,21 +4,15 @@
   "description": "Juego de pronósticos de la Liga Profesional Argentina",
   "start_url": "/fixture.html",
   "display": "standalone",
-  "background_color": "#ffffff",
+  "background_color": "#050a06",
   "theme_color": "#050a06",
   "orientation": "portrait",
   "icons": [
     {
-      "src": "/images/logosinfondo.jpeg",
-      "sizes": "512x512",
-      "type": "image/jpeg",
-      "purpose": "any"
-    },
-    {
       "src": "/icono.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
   ]
 }
