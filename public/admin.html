@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Prode — Administrador</title>
+  <title>De Rabona FC — Admin</title>
   <link rel="stylesheet" href="css/estilos.css" />
   <link rel="manifest" href="/manifest-admin.json" />
   <meta name="theme-color" content="#050a06" />
@@ -14,7 +14,11 @@
 
     <!-- Vista de login (se muestra cuando NO estas logueado) -->
     <section id="login-view" class="tarjeta" style="display:none;">
-      <h1 class="titulo-chico">PRODE</h1>
+      <div class="tarjeta-hero">
+        <img src="images/principal.jpeg" alt="" class="tarjeta-hero-img" />
+        <div class="tarjeta-hero-overlay"></div>
+        <img src="images/logoconfondo.jpeg" alt="De Rabona FC" class="tarjeta-hero-logoimg" />
+      </div>
       <p class="subtitulo">Panel de Administrador</p>
 
       <form id="form-login" class="formulario">
@@ -27,7 +31,10 @@
 
     <!-- Vista del panel (se muestra cuando SI estas logueado) -->
     <section id="panel-view" class="tarjeta tarjeta-ancha" style="display:none;">
-      <h1 class="titulo-grande">PRODE</h1>
+      <div class="admin-logo-header">
+        <img src="images/logoconfondo.jpeg" alt="De Rabona FC" />
+        <span class="admin-logo-nombre">De Rabona FC</span>
+      </div>
       <p class="subtitulo">Panel de Administrador</p>
       <p class="firma-header">by Eric Nofal</p>
 

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Prode — Entrar</title>
+  <title>De Rabona FC — Entrar</title>
   <link rel="stylesheet" href="css/estilos.css" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="theme-color" content="#050a06" />
@@ -12,18 +12,22 @@
 <body>
   <main class="pantalla-centrada">
     <section class="tarjeta">
-      <h1 class="titulo-chico">PRODE</h1>
+      <div class="tarjeta-hero">
+        <img src="images/principal.jpeg" alt="" class="tarjeta-hero-img" />
+        <div class="tarjeta-hero-overlay"></div>
+        <img src="images/logoconfondo.jpeg" alt="De Rabona FC" class="tarjeta-hero-logoimg" />
+      </div>
       <p class="subtitulo">Liga Profesional Argentina</p>
 
       <!-- Mensaje de estado (validando / errores / hola de nuevo) -->
       <p class="estado" id="estado">Validando tu acceso...</p>
 
       <!-- Boton para entrar a la app (aparece cuando el ingreso fue exitoso) -->
-      <a id="ir-app" class="boton-secundario" href="fixture.html" style="display:none;">Entrar al Prode →</a>
+      <a id="ir-app" class="boton-secundario" href="fixture.html" style="display:none;">Entrar a De Rabona FC →</a>
 
       <!-- Bienvenida para jugadores nuevos (oculta hasta que haga falta) -->
       <div id="bienvenida" style="display:none;">
-        <h2 class="subtitulo-seccion">¡Bienvenido al Prode!</h2>
+        <h2 class="subtitulo-seccion">¡Bienvenido a De Rabona FC!</h2>
         <p class="texto-ayuda">Elegí tu nombre y un avatar para empezar.</p>
 
         <form id="form-perfil" class="formulario">

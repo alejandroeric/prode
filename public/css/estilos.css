@@ -1228,3 +1228,143 @@ body.con-nav {
   font-size: 0.9rem;
   line-height: 1.5;
 }
+
+/* ===== De Rabona FC — Rebrand ===== */
+
+/* Logo en pantalla de inicio (index.html) */
+.logo-inicio {
+  height: 80px;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 0.5rem;
+}
+
+/* Hero dentro de la tarjeta (entrar.html y admin login) */
+.tarjeta-hero {
+  position: relative;
+  margin: -2.5rem -2rem 1.5rem;
+  height: 190px;
+  overflow: hidden;
+  border-radius: 10px 10px 0 0;
+}
+
+.tarjeta-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+}
+
+.tarjeta-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(5,10,6,0.1) 0%, rgba(5,10,6,0.9) 100%);
+}
+
+.tarjeta-hero-logoimg {
+  position: absolute;
+  bottom: 0.9rem;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 64px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,0.7));
+}
+
+/* Logo en cabecera de páginas de contenido */
+.cabecera-logo {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Imagen de fondo en la cabecera de páginas de contenido */
+.cabecera {
+  background-image: url('/images/principal.jpeg');
+  background-size: cover;
+  background-position: center 20%;
+  overflow: hidden;
+}
+
+.cabecera::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgba(10, 16, 10, 0.80);
+  z-index: 0;
+}
+
+.cabecera > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Logo en header del panel admin */
+.admin-logo-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 0.4rem;
+}
+
+.admin-logo-header img {
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+}
+
+.admin-logo-nombre {
+  font-size: 1.8rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #00e676;
+  line-height: 1;
+}
+
+/* Animacion fade-in entrada */
+@keyframes derFC-fadein {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.tarjeta {
+  animation: derFC-fadein 0.35s ease both;
+}
+
+/* Animacion slide-up podio */
+@keyframes derFC-slideup {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.podio-lugar {
+  animation: derFC-slideup 0.4s ease both;
+}
+.podio-lugar.plata  { animation-delay: 0.1s; }
+.podio-lugar.oro    { animation-delay: 0.05s; }
+.podio-lugar.bronce { animation-delay: 0.15s; }
+
+/* Hover en tarjetas de partido */
+.tarjeta-partido {
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.tarjeta-partido:hover {
+  transform: translateY(-2px);
+  border-color: rgba(0, 230, 118, 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tarjeta,
+  .podio-lugar,
+  .logo-inicio {
+    animation: none;
+  }
+  .tarjeta-partido {
+    transition: none;
+  }
+}
