@@ -405,6 +405,7 @@ h1 {
   align-items: center;
   gap: 0.7rem;
   padding: 0.25rem 0;
+  min-width: 0;
 }
 
 .escudo {
@@ -417,6 +418,10 @@ h1 {
 .equipo-nombre {
   flex: 1;
   font-size: 0.95rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
 }
 
 .gol {
