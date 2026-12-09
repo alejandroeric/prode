@@ -55,9 +55,9 @@ async function cargar() {
 
     // Podio: 2º a la izquierda, 1º al medio (más alto), 3º a la derecha.
     podio.innerHTML =
-      lugarPodio(tabla[1], 'plata', '🥈') +
-      lugarPodio(tabla[0], 'oro', '🥇') +
-      lugarPodio(tabla[2], 'bronce', '🥉');
+      lugarPodio(tabla[1], 'plata', '<span class="medalla-badge medalla-plata">2</span>') +
+      lugarPodio(tabla[0], 'oro',   '<span class="medalla-badge medalla-oro">1</span>') +
+      lugarPodio(tabla[2], 'bronce','<span class="medalla-badge medalla-bronce">3</span>');
 
     // Lista completa con estadisticas.
     lista.innerHTML = tabla.map((t) => `
