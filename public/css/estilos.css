@@ -8,6 +8,16 @@
   box-sizing: border-box;
 }
 
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  appearance: textfield;
+}
+
 body {
   font-family: 'Segoe UI', system-ui, sans-serif;
   /* Fondo "resplandor de estadio": negro profundo con un brillo verde sutil. */
