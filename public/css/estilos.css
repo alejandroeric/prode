@@ -410,6 +410,7 @@ h1 {
 }
 
 .gol {
+  font-family: 'Barlow Condensed', sans-serif;
   font-size: 1.8rem;
   font-weight: 800;
   min-width: 1.8rem;
@@ -718,7 +719,7 @@ h1 {
 .podio-medalla { font-size: 1.8rem; }
 .podio-avatar { font-size: 2rem; line-height: 1.2; }
 .podio-nombre { font-weight: 700; font-size: 0.9rem; margin-top: 0.2rem; }
-.podio-puntos { color: #00e676; font-weight: 800; font-size: 0.9rem; }
+.podio-puntos { font-family: 'Barlow Condensed', sans-serif; color: #00e676; font-weight: 800; font-size: 1.1rem; }
 .podio-lugar.oro .podio-puntos { color: #ffd700; }
 
 .lista-posiciones {
@@ -736,10 +737,10 @@ h1 {
   border-bottom: 1px solid #1f2a1f;
 }
 
-.pos-num { font-weight: 800; width: 2rem; color: #888; }
+.pos-num { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; width: 2rem; color: #888; font-size: 1rem; }
 .pos-nombre { flex: 1; font-weight: 700; }
 .pos-stats { font-size: 0.72rem; color: #888; }
-.pos-puntos { font-weight: 800; color: #00e676; min-width: 2.5rem; text-align: right; font-size: 1.1rem; }
+.pos-puntos { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; color: #00e676; min-width: 2.5rem; text-align: right; font-size: 1.3rem; }
 
 /* ----- Campeon anterior (recordatorio del podio pasado) ----- */
 .campeon-anterior:not(:empty) {
@@ -1102,6 +1103,7 @@ body.con-nav {
 /* ----- Pantalla Mis Pronosticos ----- */
 
 .tarjeta-partido .equipo .gol-input {
+  font-family: 'Barlow Condensed', sans-serif;
   width: 3rem;
   padding: 0.4rem;
   border-radius: 6px;
@@ -1109,7 +1111,7 @@ body.con-nav {
   background-color: #0a0f0a;
   color: #fff;
   text-align: center;
-  font-size: 1.1rem;
+  font-size: 1.3rem;
   font-weight: 700;
 }
 
