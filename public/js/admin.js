@@ -149,10 +149,16 @@ async function cargarGrupos() {
         </li>`).join('')
       : '<li class="vacio">Todavía no hay grupos.</li>';
 
-    const opcionesGrupo = grupos
-      .map((g) => `<option value="${g.id}">${escaparHtml(g.nombre)}</option>`)
-      .join('');
-    selectorGrupoJugador.innerHTML = opcionesGrupo;
+    const btnCrearJugador = formJugador.querySelector('button[type="submit"]');
+    if (grupos.length === 0) {
+      selectorGrupoJugador.innerHTML = '<option value="">— Creá un grupo primero ↑ —</option>';
+      btnCrearJugador.disabled = true;
+    } else {
+      selectorGrupoJugador.innerHTML = grupos
+        .map((g) => `<option value="${g.id}">${escaparHtml(g.nombre)}</option>`)
+        .join('');
+      btnCrearJugador.disabled = false;
+    }
     // Tambien los desplegables de Notificaciones e Historial.
     const notiTabla = document.getElementById('noti-tabla-grupo');
     const notiCampeon = document.getElementById('noti-campeon-grupo');

@@ -130,6 +130,12 @@ h1 {
   filter: brightness(1.1);
 }
 
+.formulario button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  filter: none;
+}
+
 .boton-secundario {
   margin-top: 2rem;
   background-color: #2a3a2a;
