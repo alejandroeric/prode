@@ -729,7 +729,16 @@ h1 {
   background-color: #1a1808;
 }
 
-.podio-lugar.bronce { padding-top: 0.6rem; }
+.podio-lugar.plata {
+  border-color: #aaa;
+  background-color: #141a14;
+}
+
+.podio-lugar.bronce {
+  padding-top: 0.6rem;
+  border-color: #cd7f32;
+  background-color: #161108;
+}
 
 .podio-medalla {
   font-size: 1.8rem;
@@ -776,6 +785,9 @@ h1 {
 }
 
 .pos-num { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; width: 2rem; color: #888; font-size: 1rem; }
+.fila-pos:nth-child(1) .pos-num { color: #ffd700; }
+.fila-pos:nth-child(2) .pos-num { color: #c0c0c0; }
+.fila-pos:nth-child(3) .pos-num { color: #cd7f32; }
 .pos-nombre { flex: 1; font-weight: 700; }
 .pos-stats { font-size: 0.72rem; color: #888; }
 .pos-puntos { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; color: #00e676; min-width: 2.5rem; text-align: right; font-size: 1.3rem; }
@@ -1144,12 +1156,12 @@ body.con-nav {
   font-family: 'Barlow Condensed', sans-serif;
   width: 3rem;
   padding: 0.4rem;
-  border-radius: 6px;
+  border-radius: 8px;
   border: 1px solid #2a3a2a;
   background-color: #0a0f0a;
   color: #fff;
   text-align: center;
-  font-size: 1.3rem;
+  font-size: 1.5rem;
   font-weight: 700;
 }
 
