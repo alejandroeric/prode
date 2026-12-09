@@ -1,7 +1,7 @@
 // Service Worker del Prode — permite instalar la app como PWA.
 // Estrategia: network-first para HTML y JS (siempre frescos tras un deploy),
 // cache-first solo para assets que cambian poco (iconos, manifest).
-const CACHE = 'prode-v10';
+const CACHE = 'prode-v11';
 const SOLO_CACHE = ['/icono.svg', '/icono-192.png', '/icono-512.png', '/manifest.json'];
 
 self.addEventListener('install', (e) => {

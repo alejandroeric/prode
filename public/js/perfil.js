@@ -23,7 +23,7 @@ async function cargar() {
     const avatar = (j && j.avatar) || (data.basico && data.basico.avatar) || '👤';
 
     ficha.innerHTML = `
-      <div class="ficha-avatar">${escaparHtml(avatar)}</div>
+      <div class="ficha-avatar">${renderAvatar(avatar)}</div>
       <div class="ficha-nombre">${escaparHtml(nombre)}${data.campeon ? ' ⭐' : ''}</div>
       ${data.campeon ? '<div class="ficha-campeon">⭐ Campeón del torneo anterior</div>' : ''}
       <div class="ficha-puesto">${j ? `${j.posicion}º en tu grupo · ${j.puntos} pts` : 'Sin puntos todavía'}</div>

@@ -310,14 +310,25 @@ h1 {
 }
 
 .avatar {
-  font-size: 1.6rem;
-  width: 3rem;
-  height: 3rem;
-  border-radius: 10px;
+  width: 3.8rem;
+  height: 3.8rem;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 50%;
   border: 2px solid #2a3a2a;
   background-color: #0a0f0a;
   cursor: pointer;
   transition: border-color 0.15s ease, transform 0.1s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .avatar:hover {
@@ -326,7 +337,34 @@ h1 {
 
 .avatar-elegido {
   border-color: #00e676;
+  box-shadow: 0 0 0 3px rgba(0, 230, 118, 0.25);
   background-color: #14241a;
+}
+
+/* Avatar inline en listas y rankings */
+.avatar-img {
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  object-fit: cover;
+  vertical-align: middle;
+  margin-right: 0.3rem;
+}
+
+/* Avatar grande en el podio */
+.podio-avatar .avatar-img {
+  width: 3.5rem;
+  height: 3.5rem;
+}
+
+/* Avatar en ficha de perfil */
+.ficha-avatar .avatar-img {
+  width: 5rem;
+  height: 5rem;
+}
+
+.avatar-emoji {
+  display: inline;
 }
 
 /* ----- Pantalla de Fixture ----- */

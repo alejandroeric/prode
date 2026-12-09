@@ -9,7 +9,10 @@ const formPerfil = document.getElementById('form-perfil');
 const errorPerfil = document.getElementById('error-perfil');
 
 const CLAVE_SESION = 'jugador_sesion';
-const AVATARES = ['🐺', '🦁', '🐯', '🦅', '⚽', '🔥', '👑', '🚀', '🐉', '⚡'];
+const AVATARES = [
+  'avatar01.jpg', 'avatar02.jpg', 'avatar03.jpg', 'avatar04.jpg', 'avatar05.jpg',
+  'avatar06.jpg', 'avatar07.jpg', 'avatar08.jpg', 'avatar09.jpg', 'avatar10.jpg',
+];
 
 let avatarElegido = AVATARES[0];
 
@@ -31,15 +34,18 @@ function mostrarOk(texto) {
 // Dibuja los botones de avatar y maneja la seleccion.
 function dibujarAvatares() {
   avataresDiv.innerHTML = '';
-  for (const emoji of AVATARES) {
+  for (const nombre of AVATARES) {
     const boton = document.createElement('button');
     boton.type = 'button';
     boton.className = 'avatar';
-    boton.textContent = emoji;
-    if (emoji === avatarElegido) boton.classList.add('avatar-elegido');
+    const img = document.createElement('img');
+    img.src = `images/avatares/${nombre}`;
+    img.alt = 'avatar';
+    boton.appendChild(img);
+    if (nombre === avatarElegido) boton.classList.add('avatar-elegido');
 
     boton.addEventListener('click', () => {
-      avatarElegido = emoji;
+      avatarElegido = nombre;
       document.querySelectorAll('.avatar').forEach((b) => b.classList.remove('avatar-elegido'));
       boton.classList.add('avatar-elegido');
     });

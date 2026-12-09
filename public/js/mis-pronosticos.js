@@ -168,7 +168,7 @@ async function verPronosticosDelGrupo(partidoId, contenedorGrupo) {
         const res = (p.goles_local != null && p.goles_visitante != null)
           ? `${p.goles_local}-${p.goles_visitante}`
           : '<span class="sin-datos">sin datos</span>';
-        return `<div class="grupo-fila"><span>${escaparHtml(p.avatar)} ${escaparHtml(p.nombre)}</span><span class="grupo-gol">${res}</span></div>`;
+        return `<div class="grupo-fila"><span>${renderAvatar(p.avatar)} ${escaparHtml(p.nombre)}</span><span class="grupo-gol">${res}</span></div>`;
       })
       .join('');
   } catch {

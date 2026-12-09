@@ -793,7 +793,7 @@ function renderizarHistorial(datos) {
   const filasTabla = tabla.map((t, i) => `
     <div class="hist-fila">
       <span class="hist-pos">${medallas[i] || t.posicion + 'º'}</span>
-      <span class="hist-nombre">${escaparHtml(t.avatar)} ${escaparHtml(t.nombre)}</span>
+      <span class="hist-nombre">${renderAvatar(t.avatar)} ${escaparHtml(t.nombre)}</span>
       <span class="hist-pts">${t.puntos} pts</span>
       <span class="hist-extra">${t.exactos} exactos · ${t.efectividad}%</span>
     </div>`).join('');

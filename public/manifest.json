@@ -2,7 +2,7 @@
   "name": "De Rabona FC",
   "short_name": "De Rabona",
   "description": "Juego de pronósticos de la Liga Profesional Argentina",
-  "start_url": "/fixture.html",
+  "start_url": "/",
   "display": "standalone",
   "background_color": "#050a06",
   "theme_color": "#050a06",
