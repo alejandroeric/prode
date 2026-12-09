@@ -166,6 +166,10 @@ h1 {
 
 .tab-admin {
   flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
   padding: 0.7rem 0.4rem;
   border: none;
   background: transparent;
@@ -1004,10 +1008,13 @@ body.con-nav {
   border-radius: 6px;
   border: none;
   background-color: #25d366;
+  color: #0a0f0a;
   cursor: pointer;
   font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
-
 
 .boton-wsp {
   width: 100%;
@@ -1019,6 +1026,10 @@ body.con-nav {
   font-weight: 700;
   font-size: 1rem;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
 }
 
 .label-imagen {
