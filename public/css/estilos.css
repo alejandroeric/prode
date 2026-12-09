@@ -1542,6 +1542,13 @@ body.con-nav {
   animation: derFC-fadein 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+/* Wrapper para agrupar dos logos en la cabecera */
+.cabecera-logos {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
 /* Imagen de fondo en la cabecera de páginas de contenido */
 .cabecera {
   background-image: url('/images/principal.jpeg');
@@ -1572,12 +1579,24 @@ body.con-nav {
   margin-bottom: 0.4rem;
 }
 
-.admin-logo-header img {
+.admin-logo-header .admin-logos-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.admin-logo-header img.admin-escudo {
   height: 72px;
   width: 72px;
   object-fit: cover;
   border-radius: 50%;
   box-shadow: 0 0 0 3px rgba(0,230,118,0.25);
+}
+
+.admin-logo-header img.admin-wordmark {
+  height: 56px;
+  width: auto;
+  object-fit: contain;
 }
 
 .admin-logo-nombre {
