@@ -76,18 +76,19 @@ h1 {
 }
 
 .tarjeta {
-  background: rgba(0, 15, 5, 0.5);
-  backdrop-filter: blur(16px) saturate(150%);
-  -webkit-backdrop-filter: blur(16px) saturate(150%);
-  border: 1px solid rgba(0, 230, 118, 0.15);
+  background: rgba(2, 18, 8, 0.82);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(0, 230, 118, 0.4);
   border-radius: 14px;
   padding: 2.5rem 2rem;
   width: 100%;
   max-width: 360px;
   text-align: center;
   box-shadow:
-    0 8px 40px rgba(0, 0, 0, 0.5),
-    inset 0 1px 0 rgba(0, 230, 118, 0.08);
+    0 16px 60px rgba(0, 0, 0, 0.7),
+    0 0 0 1px rgba(0, 230, 118, 0.08),
+    inset 0 1px 0 rgba(0, 230, 118, 0.15);
 }
 
 .titulo-chico {
@@ -276,8 +277,8 @@ h1 {
 }
 
 .jugador {
-  background: rgba(0, 20, 8, 0.6);
-  border: 1px solid rgba(0, 230, 118, 0.1);
+  background: rgba(0, 55, 22, 0.55);
+  border: 1px solid rgba(0, 230, 118, 0.25);
   border-radius: 8px;
   padding: 0.8rem;
   transition: border-color 0.15s ease, transform 0.15s ease;
@@ -487,15 +488,16 @@ h1 {
 }
 
 .tarjeta-partido {
-  background: rgba(0, 20, 8, 0.45);
-  backdrop-filter: blur(10px) saturate(140%);
-  -webkit-backdrop-filter: blur(10px) saturate(140%);
-  border: 1px solid rgba(0, 230, 118, 0.12);
+  background: rgba(0, 70, 28, 0.55);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid rgba(0, 230, 118, 0.35);
   border-radius: 12px;
   padding: 0.9rem 1rem;
   box-shadow:
-    0 4px 20px rgba(0, 0, 0, 0.4),
-    inset 0 1px 0 rgba(0, 230, 118, 0.07);
+    0 4px 24px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(0, 230, 118, 0.06),
+    inset 0 1px 0 rgba(0, 230, 118, 0.18);
   will-change: transform;
 }
 
@@ -821,32 +823,34 @@ h1 {
   flex: 1;
   max-width: 8rem;
   text-align: center;
-  background: rgba(0, 0, 0, 0.35);
-  backdrop-filter: blur(12px) saturate(150%);
-  -webkit-backdrop-filter: blur(12px) saturate(150%);
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(10, 40, 20, 0.5);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: 12px 12px 0 0;
   padding: 1rem 0.4rem;
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.15);
   transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease;
 }
 
 .podio-lugar.oro {
   padding-top: 2.2rem;
-  border-color: rgba(255, 215, 0, 0.5);
-  background: rgba(26, 24, 8, 0.45);
-  box-shadow: 0 4px 24px rgba(255, 215, 0, 0.1), inset 0 1px 0 rgba(255, 215, 0, 0.1);
+  border-color: rgba(255, 215, 0, 0.7);
+  background: rgba(60, 50, 10, 0.55);
+  box-shadow: 0 8px 32px rgba(255, 215, 0, 0.2), inset 0 1px 0 rgba(255, 215, 0, 0.25);
 }
 
 .podio-lugar.plata {
-  border-color: rgba(170, 170, 170, 0.4);
-  background: rgba(20, 26, 20, 0.4);
+  border-color: rgba(192, 192, 192, 0.6);
+  background: rgba(40, 55, 40, 0.5);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(200, 200, 200, 0.2);
 }
 
 .podio-lugar.bronce {
   padding-top: 0.6rem;
-  border-color: rgba(205, 127, 50, 0.4);
-  background: rgba(22, 17, 8, 0.4);
+  border-color: rgba(205, 127, 50, 0.6);
+  background: rgba(55, 38, 12, 0.5);
+  box-shadow: 0 8px 32px rgba(205, 127, 50, 0.15), inset 0 1px 0 rgba(205, 127, 50, 0.2);
 }
 
 .podio-lugar:hover {
@@ -1652,11 +1656,11 @@ body.con-nav {
 
 .tarjeta-partido:hover {
   transform: translateY(-3px);
-  border-color: rgba(0, 230, 118, 0.35);
+  border-color: rgba(0, 230, 118, 0.6);
   box-shadow:
-    0 8px 32px rgba(0, 0, 0, 0.5),
-    0 0 0 1px rgba(0, 230, 118, 0.1),
-    inset 0 1px 0 rgba(0, 230, 118, 0.12);
+    0 12px 36px rgba(0, 0, 0, 0.55),
+    0 0 20px rgba(0, 230, 118, 0.12),
+    inset 0 1px 0 rgba(0, 230, 118, 0.25);
 }
 
 @media (prefers-reduced-motion: reduce) {
