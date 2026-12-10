@@ -214,7 +214,7 @@ h1 {
   font-weight: 700;
   cursor: pointer;
   border-bottom: 2px solid transparent;
-  transition: color 0.15s ease, transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: color 0.15s ease, border-bottom-color 0.15s ease, transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .tab-admin:hover:not(.activo) {
@@ -223,7 +223,7 @@ h1 {
 }
 
 .tab-admin:active {
-  transform: scale(0.95);
+  transform: scale(0.96);
   transition: transform 0.08s ease;
 }
 
@@ -471,6 +471,18 @@ h1 {
   color: #00e676;
   font-size: 1.1rem;
   cursor: pointer;
+  transition: transform 150ms ease-out, background-color 150ms ease-out, border-color 150ms ease-out;
+}
+
+@media (hover: hover) {
+  .navegacion-fecha button:not(:disabled):hover {
+    background-color: #182818;
+    border-color: rgba(0, 230, 118, 0.4);
+  }
+}
+
+.navegacion-fecha button:not(:disabled):active {
+  transform: scale(0.96);
 }
 
 .navegacion-fecha button:disabled {
@@ -1024,6 +1036,7 @@ h1 {
   flex-direction: column;
   gap: 1rem;
   position: relative;
+  animation: derFC-fadein 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 .tut-cerrar {
@@ -1117,7 +1130,7 @@ body.con-nav {
 }
 
 .nav-item:active {
-  transform: scale(0.9);
+  transform: scale(0.96);
   transition: transform 0.08s ease;
 }
 
@@ -1210,6 +1223,18 @@ body.con-nav {
   color: #00e676;
   font-size: 0.85rem;
   cursor: pointer;
+  transition: transform 150ms ease-out, border-color 150ms ease-out, box-shadow 150ms ease-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+@media (hover: hover) {
+  .btn-pronos:hover {
+    border-color: rgba(0, 230, 118, 0.5);
+    box-shadow: 0 0 8px rgba(0, 230, 118, 0.1);
+  }
 }
 
 .sin-datos {
@@ -1415,6 +1440,14 @@ body.con-nav {
   color: #6ea8ff;
   font-size: 0.85rem;
   cursor: pointer;
+  transition: transform 150ms ease-out, border-color 150ms ease-out, box-shadow 150ms ease-out;
+}
+
+@media (hover: hover) {
+  .btn-analisis:hover {
+    border-color: rgba(110, 168, 255, 0.4);
+    box-shadow: 0 0 8px rgba(110, 168, 255, 0.08);
+  }
 }
 
 .panel-analisis {
@@ -1723,9 +1756,34 @@ body.con-nav {
     inset 0 1px 0 rgba(0, 230, 118, 0.25);
 }
 
+/* Entrada escalonada de posiciones en la tabla */
+.fila-pos {
+  animation: derFC-fadein 0.3s ease-out both;
+}
+.fila-pos:nth-child(2) { animation-delay: 0.05s; }
+.fila-pos:nth-child(3) { animation-delay: 0.10s; }
+.fila-pos:nth-child(4) { animation-delay: 0.15s; }
+.fila-pos:nth-child(5) { animation-delay: 0.20s; }
+.fila-pos:nth-child(6) { animation-delay: 0.25s; }
+.fila-pos:nth-child(7) { animation-delay: 0.30s; }
+
+/* Press feedback en botones admin que lo necesitaban */
+.grupo-acciones button:active,
+.jugador-controles button:active,
+.jugador-link button:active,
+.btn-ver-grupo:active,
+.btn-wsp:active,
+.boton-wsp:active,
+.btn-analizar:active {
+  transform: scale(0.96);
+  transition: transform 0.08s ease;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .tarjeta,
+  .tut-card,
   .podio-lugar,
+  .fila-pos,
   .logo-inicio,
   .cabecera-logo {
     animation: none;
@@ -1738,7 +1796,15 @@ body.con-nav {
   .nav-item:hover,
   .nav-item:active,
   .formulario button:active,
-  .barra-guardar button:active {
+  .barra-guardar button:active,
+  .grupo-acciones button:active,
+  .jugador-controles button:active,
+  .jugador-link button:active,
+  .btn-ver-grupo:active,
+  .btn-wsp:active,
+  .boton-wsp:active,
+  .btn-analizar:active,
+  .navegacion-fecha button:active {
     transform: none;
     transition: none;
   }
@@ -1750,6 +1816,11 @@ body.con-nav {
   }
   .podio-lugar:hover {
     transform: none;
+  }
+  .btn-pronos,
+  .btn-analisis,
+  .navegacion-fecha button {
+    transition: none;
   }
 }
 
