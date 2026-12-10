@@ -53,7 +53,10 @@ function tarjetaPartido(p) {
         <span class="partido-hora">${finalizado ? (p.estadio || '') : formatearInicio(p.inicio)}</span>
       </div>
       <div class="acciones-partido">
-        <button type="button" class="btn-pronos" data-partido="${p.id}">🔮 Pronósticos</button>
+        <button type="button" class="btn-pronos" data-partido="${p.id}">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Pronósticos
+        </button>
       </div>
       <div class="datos-partido" id="pronos-${p.id}"></div>
     </article>
