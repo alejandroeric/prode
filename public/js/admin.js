@@ -596,15 +596,20 @@ function dibujarAdminPartidos(partidos) {
       .join('');
 
     li.innerHTML = `
-      <div class="jugador-info">
-        <span class="jugador-nombre">${escaparHtml(p.local)} vs ${escaparHtml(p.visitante)}</span>
-      </div>
       <div class="editar-partido">
-        <input type="number" class="gol-input" value="${p.goles_local ?? ''}" placeholder="-" />
-        <input type="number" class="gol-input" value="${p.goles_visitante ?? ''}" placeholder="-" />
-        <select class="select-estado">${opciones}</select>
-        <button type="button" class="btn-guardar">Guardar</button>
-        <button type="button" class="btn-borrar">Borrar</button>
+        <div class="editar-equipo">
+          <span class="equipo-nombre">${escaparHtml(p.local)}</span>
+          <input type="number" class="gol-input" value="${p.goles_local ?? ''}" placeholder="-" />
+        </div>
+        <div class="editar-equipo">
+          <span class="equipo-nombre">${escaparHtml(p.visitante)}</span>
+          <input type="number" class="gol-input" value="${p.goles_visitante ?? ''}" placeholder="-" />
+        </div>
+        <div class="editar-partido-controles">
+          <select class="select-estado">${opciones}</select>
+          <button type="button" class="btn-guardar">Guardar</button>
+          <button type="button" class="btn-borrar">Borrar partido</button>
+        </div>
       </div>
     `;
 

@@ -631,9 +631,31 @@ h1 {
 
 .editar-partido {
   display: flex;
-  gap: 0.4rem;
+  flex-direction: column;
+  gap: 0.3rem;
+  width: 100%;
+}
+
+.editar-equipo {
+  display: flex;
   align-items: center;
+  gap: 0.6rem;
+}
+
+.editar-equipo .equipo-nombre {
+  flex: 1;
+  font-size: 0.9rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.editar-partido-controles {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
   flex-wrap: wrap;
+  margin-top: 0.3rem;
 }
 
 .editar-partido .gol-input {
@@ -644,6 +666,9 @@ h1 {
   background-color: #0a0f0a;
   color: #fff;
   text-align: center;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.3rem;
+  flex-shrink: 0;
 }
 
 .editar-partido .select-estado {
@@ -652,6 +677,7 @@ h1 {
   border: 1px solid #2a3a2a;
   background-color: #0a0f0a;
   color: #fff;
+  font-size: 0.8rem;
 }
 
 .editar-partido .btn-guardar,
