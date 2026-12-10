@@ -38,10 +38,11 @@ async function cargar() {
 
     // Banner con el torneo activo y el premio.
     const info = document.getElementById('info-torneo');
+    const logoLpf = '<img src="images/afa_lpftransparente.png" alt="Liga Profesional" class="logo-lpf" />';
     const partes = [];
-    if (torneo) partes.push('🏆 ' + torneo);
-    if (premio) partes.push('Premio: ' + premio);
-    info.textContent = partes.join(' · ');
+    if (torneo) partes.push(logoLpf + escaparHtml(torneo));
+    if (premio) partes.push('Premio: ' + escaparHtml(premio));
+    info.innerHTML = partes.join(' · ');
 
     // Recordatorio del campeon anterior (podio del torneo pasado).
     const campAnt = document.getElementById('campeon-anterior');

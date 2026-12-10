@@ -816,7 +816,7 @@ function renderizarHistorial(datos) {
   }
 
   document.getElementById('historial-contenido').innerHTML = `
-    <h3 class="hist-titulo">🏆 ${escaparHtml(torneo)} — Tabla final</h3>
+    <h3 class="hist-titulo"><img src="images/afa_lpftransparente.png" alt="" class="logo-lpf" /> ${escaparHtml(torneo)} — Tabla final</h3>
     <div class="hist-tabla">${filasTabla}</div>
     ${bloqueDestacados}`;
   document.getElementById('historial-panel').hidden = false;

@@ -1592,6 +1592,27 @@ body.con-nav {
   gap: 0.5rem;
 }
 
+/* Logo de la Liga Profesional / AFA junto al nombre del torneo */
+.logo-lpf {
+  height: 24px;
+  width: auto;
+  object-fit: contain;
+  vertical-align: middle;
+  margin-right: 0.3rem;
+  filter: drop-shadow(0 1px 3px rgba(0,0,0,0.5));
+}
+
+/* Wrapper del selector de temporada con el logo LPF a la izquierda */
+.selector-torneo {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.selector-torneo .logo-lpf {
+  height: 28px;
+  flex-shrink: 0;
+}
+
 /* Imagen de fondo en la cabecera de páginas de contenido */
 .cabecera {
   background-image: url('/images/principal.jpeg');
