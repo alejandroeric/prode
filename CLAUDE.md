@@ -46,9 +46,14 @@ Juego web privado de pronósticos de fútbol argentino para hasta 20 amigos, inv
 
 ## Skills relevantes
 
+- `/ui-suite` — Suite de diseño UI completa (motion, glass, typo, colores, layout). Usar antes de cualquier tarea visual.
 - `/frontend-design` — diseño oscuro/agresivo al estilo Bet365
+- `/better-motion` — animaciones con valores exactos (instalada vía jakubkrehel/skills)
+- `/better-ui` — polish de superficies e íconos (instalada vía jakubkrehel/skills)
+- `/better-typography` — tipografía y texto (instalada vía jakubkrehel/skills)
+- `/interface-review` — revisar diff de interfaz (instalada vía jakubkrehel/skills)
+- `/viewport-audit` — auditar la app en todos los anchos (instalada vía jakubkrehel/skills)
 - `/agent-browser` — testing de flujos de pronóstico y ranking
 - `/dataviz` — tablas de puntajes y posiciones
 - `/setup-audit` — audita el entorno completo de Claude Code (skills, hooks, MCPs, memoria)
-- `/find-skills` — busca e instala skills del ecosistema para este proyecto
 - `/proactive-agent` — arquitectura proactiva; ayuda a mantener contexto entre sesiones
