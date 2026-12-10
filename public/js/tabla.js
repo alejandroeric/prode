@@ -5,12 +5,18 @@ const podio = document.getElementById('podio');
 const lista = document.getElementById('lista-posiciones');
 const estado = document.getElementById('estado');
 
+const MEDALLAS = {
+  oro:    '<img src="images/medallaoro.png"    alt="1°" class="medalla-img" />',
+  plata:  '<img src="images/medallaplata.png"  alt="2°" class="medalla-img" />',
+  bronce: '<img src="images/medallabronce.png" alt="3°" class="medalla-img" />',
+};
+
 // Una posicion del podio (puede no existir si hay menos de 3 jugadores).
-function lugarPodio(t, clase, medalla) {
+function lugarPodio(t, clase) {
   if (!t) return '';
   return `
     <div class="podio-lugar ${clase}">
-      <div class="podio-medalla">${medalla}</div>
+      <div class="podio-medalla">${MEDALLAS[clase]}</div>
       <div class="podio-avatar">${renderAvatar(t.avatar)}</div>
       <div class="podio-nombre">${escaparHtml(t.nombre)}${t.campeon ? ' ⭐' : ''}</div>
       <div class="podio-puntos">${t.puntos} pts</div>
@@ -40,10 +46,10 @@ async function cargar() {
     // Recordatorio del campeon anterior (podio del torneo pasado).
     const campAnt = document.getElementById('campeon-anterior');
     if (campeonAnterior && campeonAnterior.podio.length) {
-      const medallas = ['🥇', '🥈', '🥉'];
+      const clases = ['oro', 'plata', 'bronce'];
       campAnt.innerHTML = `<div class="ca-titulo">⭐ Campeón anterior · ${escaparHtml(campeonAnterior.torneo)}</div>` +
         campeonAnterior.podio.map((p, i) =>
-          `<div class="ca-fila"><span>${medallas[i] || ''} ${renderAvatar(p.avatar)} ${escaparHtml(p.nombre)}</span><span class="ca-pts">${p.puntos} pts</span></div>`).join('');
+          `<div class="ca-fila"><span>${MEDALLAS[clases[i]] || ''} ${renderAvatar(p.avatar)} ${escaparHtml(p.nombre)}</span><span class="ca-pts">${p.puntos} pts</span></div>`).join('');
     } else {
       campAnt.innerHTML = '';
     }
@@ -55,9 +61,9 @@ async function cargar() {
 
     // Podio: 2º a la izquierda, 1º al medio (más alto), 3º a la derecha.
     podio.innerHTML =
-      lugarPodio(tabla[1], 'plata', '<span class="medalla-badge medalla-plata">2</span>') +
-      lugarPodio(tabla[0], 'oro',   '<span class="medalla-badge medalla-oro">1</span>') +
-      lugarPodio(tabla[2], 'bronce','<span class="medalla-badge medalla-bronce">3</span>');
+      lugarPodio(tabla[1], 'plata') +
+      lugarPodio(tabla[0], 'oro') +
+      lugarPodio(tabla[2], 'bronce');
 
     // Lista completa con estadisticas.
     lista.innerHTML = tabla.map((t) => `
