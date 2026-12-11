@@ -135,10 +135,6 @@ h1 {
   transition: filter 0.15s ease;
 }
 
-.formulario button:hover,
-.boton-secundario:hover {
-  filter: brightness(1.1);
-}
 
 .formulario button:active,
 .boton-secundario:active,
@@ -217,10 +213,6 @@ h1 {
   transition: color 0.15s ease, border-bottom-color 0.15s ease, transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.tab-admin:hover:not(.activo) {
-  color: #aaa;
-  transform: translateY(-1px);
-}
 
 .tab-admin:active {
   transform: scale(0.96);
@@ -284,10 +276,6 @@ h1 {
   transition: border-color 0.15s ease, transform 0.15s ease;
 }
 
-.jugador:hover {
-  border-color: rgba(0, 230, 118, 0.25);
-  transform: translateX(3px);
-}
 
 .jugador-info {
   display: flex;
@@ -375,11 +363,6 @@ h1 {
   display: block;
 }
 
-.formulario .avatar:hover,
-.avatar:hover {
-  transform: scale(1.05);
-  filter: none !important;
-}
 
 .formulario .avatar-elegido,
 .avatar-elegido {
@@ -730,9 +713,6 @@ h1 {
   transition: border-color 0.15s ease;
 }
 
-.lista-grupos .grupo-item:hover {
-  border-color: rgba(0, 230, 118, 0.3);
-}
 
 .grupo-acciones {
   display: flex;
@@ -891,10 +871,6 @@ h1 {
   box-shadow: 0 8px 32px rgba(205, 127, 50, 0.15), inset 0 1px 0 rgba(205, 127, 50, 0.2);
 }
 
-.podio-lugar:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.12);
-}
 
 .podio-medalla {
   display: flex;
@@ -1125,9 +1101,6 @@ body.con-nav {
   transition: color 0.15s, transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.nav-item:hover {
-  transform: translateY(-2px);
-}
 
 .nav-item:active {
   transform: scale(0.96);
@@ -1319,9 +1292,6 @@ body.con-nav {
   transition: border-color 0.15s ease;
 }
 
-.hist-fila:hover {
-  border-color: rgba(0, 230, 118, 0.2);
-}
 
 .hist-pos { font-size: 1.1rem; }
 .hist-nombre { font-weight: 600; color: #e0e0e0; }
@@ -1747,14 +1717,6 @@ body.con-nav {
   transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.18s ease, border-color 0.18s ease;
 }
 
-.tarjeta-partido:hover {
-  transform: translateY(-3px);
-  border-color: rgba(0, 230, 118, 0.6);
-  box-shadow:
-    0 12px 36px rgba(0, 0, 0, 0.55),
-    0 0 20px rgba(0, 230, 118, 0.12),
-    inset 0 1px 0 rgba(0, 230, 118, 0.25);
-}
 
 /* Entrada escalonada de posiciones en la tabla */
 .fila-pos {
@@ -1777,6 +1739,76 @@ body.con-nav {
 .btn-analizar:active {
   transform: scale(0.96);
   transition: transform 0.08s ease;
+}
+
+/* Outline sutil en imágenes de contenido (dark UI: blanco al 10%) */
+.avatar-img {
+  outline: 1px solid oklch(1 0 0 / 0.1);
+  outline-offset: -1px;
+}
+
+.tarjeta-hero-img {
+  outline: 1px solid oklch(1 0 0 / 0.1);
+  outline-offset: -1px;
+}
+
+/* Suprimir tap highlight nativo en elementos con press customizado */
+button,
+.nav-item,
+.avatar,
+.formulario .avatar {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Hover gateado — solo en dispositivos con puntero que soporta hover.
+   En touch, :hover queda latched y transforms "pegan" el estado visualmente. */
+@media (hover: hover) {
+  .formulario button:hover,
+  .boton-secundario:hover {
+    filter: brightness(1.1);
+  }
+
+  .tab-admin:hover:not(.activo) {
+    color: #aaa;
+    transform: translateY(-1px);
+  }
+
+  .jugador:hover {
+    border-color: rgba(0, 230, 118, 0.4);
+    transform: translateX(3px);
+  }
+
+  .formulario .avatar:hover,
+  .avatar:hover {
+    transform: scale(1.05);
+    filter: none !important;
+  }
+
+  .podio-lugar:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  }
+
+  .lista-grupos .grupo-item:hover {
+    border-color: rgba(0, 230, 118, 0.3);
+  }
+
+  .hist-fila:hover {
+    border-color: rgba(0, 230, 118, 0.2);
+  }
+
+  .nav-item:hover {
+    transform: translateY(-2px);
+  }
+
+  .tarjeta-partido:hover {
+    transform: translateY(-3px);
+    border-color: rgba(0, 230, 118, 0.6);
+    box-shadow:
+      0 12px 36px rgba(0, 0, 0, 0.55),
+      0 0 20px rgba(0, 230, 118, 0.12),
+      inset 0 1px 0 rgba(0, 230, 118, 0.25);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
