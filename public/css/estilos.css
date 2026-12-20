@@ -1675,9 +1675,7 @@ body.con-nav {
 .admin-logo-header img.admin-escudo {
   height: 72px;
   width: 72px;
-  object-fit: cover;
-  border-radius: 50%;
-  box-shadow: 0 0 0 3px rgba(0,230,118,0.25);
+  object-fit: contain;
 }
 
 .admin-logo-header img.admin-wordmark {
