@@ -29,6 +29,27 @@ window.addEventListener('beforeinstallprompt', (e) => {
   window._pwaPrompt = e;
 });
 
+// Botones "Actualizar": borra el cache de la PWA y recarga para traer la ultima version.
+// No toca localStorage, asi que la sesion y la identidad se mantienen.
+document.addEventListener('click', async (e) => {
+  const btn = e.target.closest('[data-actualizar]');
+  if (!btn) return;
+  btn.disabled = true;
+  btn.textContent = 'Actualizando...';
+  try {
+    if ('serviceWorker' in navigator) {
+      const regs = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(regs.map((r) => r.unregister()));
+    }
+    if (window.caches) {
+      const claves = await caches.keys();
+      await Promise.all(claves.map((k) => caches.delete(k)));
+    }
+  } finally {
+    location.reload();
+  }
+});
+
 // Registra el Service Worker para habilitar la PWA (instalacion como app).
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
