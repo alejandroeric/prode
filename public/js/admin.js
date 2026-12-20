@@ -11,11 +11,13 @@ const CLAVE_TOKEN = 'admin_token'; // nombre con el que guardamos el token en el
 function mostrarLogin() {
   loginView.style.display = 'block';
   panelView.style.display = 'none';
+  document.body.classList.remove('panel-activo');
 }
 
 function mostrarPanel() {
   loginView.style.display = 'none';
   panelView.style.display = 'flex';
+  document.body.classList.add('panel-activo');
   cargarGrupos();
   cargarJugadores();
   cargarConteoPartidos();

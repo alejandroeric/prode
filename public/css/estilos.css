@@ -1581,7 +1581,9 @@ body.con-nav {
 
 .tarjeta-hero-pie {
   margin: 0.75rem -1.25rem 0;
-  height: 110px;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  max-height: 34dvh;
   flex-shrink: 0;
   border-radius: 0 0 10px 10px;
 }
@@ -1593,6 +1595,19 @@ body.con-nav {
   height: calc(100dvh - 2rem);
   max-height: 900px;
   padding: 1.25rem 1.25rem 0;
+}
+
+/* Con el panel abierto la pagina queda fija al alto visible (dvh): sin esto,
+   el 100vh del body es mas alto que la pantalla en el celular y la pagina se desliza. */
+body.panel-activo {
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+body.panel-activo .pantalla-centrada {
+  min-height: 0;
+  height: 100dvh;
 }
 
 #panel-view .admin-logo-header {
@@ -1628,6 +1643,8 @@ body.con-nav {
   min-height: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #2a3a2a transparent;
 }
 
 .panel-scroll .acciones-pie .boton-secundario {
@@ -1635,8 +1652,14 @@ body.con-nav {
   margin-bottom: 1rem;
 }
 
+.tarjeta-hero-pie .tarjeta-hero-img {
+  position: absolute;
+  inset: 0;
+  object-position: center;
+}
+
 .tarjeta-hero-pie .tarjeta-hero-overlay {
-  background: linear-gradient(to top, rgba(5,10,6,0.1) 0%, rgba(5,10,6,0.9) 100%);
+  background: linear-gradient(to bottom, rgba(5,10,6,0.55) 0%, rgba(5,10,6,0) 28%);
 }
 
 .tarjeta-hero-logoimg {
