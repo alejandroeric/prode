@@ -1568,6 +1568,15 @@ body.con-nav {
   background: linear-gradient(to bottom, rgba(5,10,6,0.1) 0%, rgba(5,10,6,0.9) 100%);
 }
 
+.tarjeta-hero-pie {
+  margin: 2rem -2rem -2.5rem;
+  border-radius: 0 0 10px 10px;
+}
+
+.tarjeta-hero-pie .tarjeta-hero-overlay {
+  background: linear-gradient(to top, rgba(5,10,6,0.1) 0%, rgba(5,10,6,0.9) 100%);
+}
+
 .tarjeta-hero-logoimg {
   position: absolute;
   bottom: 0.9rem;
