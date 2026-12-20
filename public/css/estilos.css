@@ -1580,8 +1580,59 @@ body.con-nav {
 }
 
 .tarjeta-hero-pie {
-  margin: 2rem -2rem -2.5rem;
+  margin: 0.75rem -1.25rem 0;
+  height: 110px;
+  flex-shrink: 0;
   border-radius: 0 0 10px 10px;
+}
+
+/* Panel de admin: la tarjeta ocupa el alto de la pantalla, el contenido de
+   cada pestaña scrollea por dentro y la imagen del pie queda siempre completa. */
+#panel-view {
+  flex-direction: column;
+  height: calc(100dvh - 2rem);
+  max-height: 900px;
+  padding: 1.25rem 1.25rem 0;
+}
+
+#panel-view .admin-logo-header {
+  gap: 0.3rem;
+  margin-bottom: 0;
+}
+
+#panel-view .admin-logo-header img.admin-escudo {
+  height: 48px;
+  width: 48px;
+}
+
+#panel-view .admin-logo-header img.admin-wordmark {
+  height: 36px;
+}
+
+#panel-view .subtitulo {
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+}
+
+#panel-view .firma-header {
+  font-size: 0.7rem;
+  margin-top: 0;
+}
+
+#panel-view .tabs-admin {
+  margin: 0.5rem 0 0;
+}
+
+.panel-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.panel-scroll .acciones-pie .boton-secundario {
+  margin-top: 1.25rem;
+  margin-bottom: 1rem;
 }
 
 .tarjeta-hero-pie .tarjeta-hero-overlay {

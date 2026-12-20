@@ -15,7 +15,7 @@ function mostrarLogin() {
 
 function mostrarPanel() {
   loginView.style.display = 'none';
-  panelView.style.display = 'block';
+  panelView.style.display = 'flex';
   cargarGrupos();
   cargarJugadores();
   cargarConteoPartidos();
